@@ -1,6 +1,8 @@
 # Install-VMWare-Install-Kali-Linux-and-Install-Sleuth-Kit
-### Name:
-### Reg No:
+
+### Name: Rajathurai K
+### Reg No: 212225100036
+
 ## AIM:
 
 To install VMware, set up Kali Linux as a virtual machine, and install Sleuth Kit for digital forensic analysis.
@@ -45,14 +47,15 @@ To install VMware, set up Kali Linux as a virtual machine, and install Sleuth Ki
 ## OUTPUT:
 **VIRTUAL BOX:**
 
+![alt text](output-01.png)
 
 **KALI LINUX:**
 
-
+ ![alt text](output-02.png)
 
 **SLEUTH-KIT:**
 
-
+ ![alt text](output-03.png)
 
 ## RESULT:
 The setup and installation of VMware, Kali Linux, and Sleuth Kit was completed successfully.
